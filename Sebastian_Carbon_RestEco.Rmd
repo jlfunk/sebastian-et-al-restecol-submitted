@@ -1,6 +1,6 @@
 ---
 title: "Sebastian_Carbon_RestEco.Rmd"
-author: "Laurel Sebatian"
+author: "Laurel Sebastian"
 date: "2025-08-06"
 output: html_document
 ---
